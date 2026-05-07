@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracker</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+
+        body{
+            font-family:Arial;
+            margin-left:5vw;
+            margin-top:15px;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav button{
+            background:#d95d5d;
+            color:white;
+            border:none;
+            padding:6px 10px;
+            border-radius:5px;
+        }
+
+        .box{
+            width:63%;
+            background:#3b719f;
+            color:white;
+            padding:25px;
+            border-radius:5px;
+            margin-top:50px;
+        }
+
+        input{
+            padding:7px;
+            margin:5px;
+            width:80px;
+            border:none;
+            border-radius:4px;
+        }
+
+        button{
+            background:#d95d5d;
+            color:white;
+            border:none;
+            padding:8px;
+            border-radius:5px;
+        }
+
+        #chart_div{
+            background:white;
+            margin-top:20px;
+            border-radius:5px;
+            padding:10px;
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <h2>10-Emerald Attendance</h2>
+        <div>
+            <a href="index.html"><button>Classmates</button></a>
+            <a href="tracker.html"><button>Tracker</button></a>
+            <a href="photos.html"><button>Photos</button></a>
+    </div>
+    </nav>
+
+    <div class="box">
+        <h1>Weekly Absences</h1>
+        <p>Mon</p><input type="number" id="mon">
+        <p>Tue</p><input type="number" id="tue"><br>
+        <p>Wed</p><input type="number" id="wed">
+        <p>Thurs</p><input type="number" id="thu">
+        <p>Fri</p>
+        <input type="number" id="fri"><br><br>
+        <button py-click="make_chart">Generate Graph</button>
+        <div id="chart_div"></div>
+    </div>
+<py-config>packages = ["matplotlib"]</py-config>
+<py-script src="tracker.py"></py-script>
+</body>
+</html>

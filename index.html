@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classmates</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin-left: 6vw;
+            margin-right: 4vw;
+            margin-top: 15px;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav button {
+            background-color: #d95d5d;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 5px;
+            margin-left: 4px;
+        }
+        .box {
+            background-color: #3b719f;
+            color: white;
+            width: 60%;
+            margin-top: 55px;
+            padding: 25px;
+            border-radius: 5px;
+        }
+        input {
+            margin: 8px;
+            padding: 7px;
+            border: none;
+            border-radius: 4px;
+            width: 70%;
+        }
+        button {
+            background-color: #d95d5d;
+            color: white;
+            border: none;
+            padding: 8px;
+            border-radius: 5px;
+        }
+        #output {
+            background: white;
+            color: black;
+            margin-top: 20px;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: left;
+        }
+        .student {
+            border-bottom: 1px solid lightgray;
+            padding: 6px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+      <h2>10-Emerald Website</h2>
+        <div>
+            <a href="index.html"><button>Classmates</button></a>
+            <a href="tracker.html"><button>Tracker</button></a>
+          <a href="photos.html"><button>Photos</button></a>
+        </div>
+</nav>
+    <div class="box">
+        <h1>Classmate List</h1>
+        <input type="text" id="name" placeholder="Name"><br>
+        <input type="text" id="sec" placeholder="Section"><br>
+        <input type="text" id="sub" placeholder="Subject"><br><br>
+        <button py-click="add">Add</button>
+        <button py-click="show">Show</button>
+        <div id="output"></div>
+    </div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
